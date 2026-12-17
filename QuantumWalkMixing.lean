@@ -1,3 +1,10 @@
 module
 
 public import QuantumWalkMixing.EvenCycles
+public import QuantumWalkMixing.Width
+public import QuantumWalkMixing.CommonFactor
+public import QuantumWalkMixing.CycloNorm
+public import QuantumWalkMixing.SchanuelReduction
+public import QuantumWalkMixing.AllCycles
+public import QuantumWalkMixing.Chain
+public import QuantumWalkMixing.SmallCycles
