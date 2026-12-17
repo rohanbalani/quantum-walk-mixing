@@ -1,6 +1,6 @@
 # Quantum walk mixing on cycles (Lean 4)
 
-**Status: private working repository — unpublished.**
+**Paper:** R. Balani, *Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture* (preprint, 2026). arXiv link: to be added.
 
 A Lean 4 / Mathlib formalization of two results on continuous-time quantum walks on cycles:
 

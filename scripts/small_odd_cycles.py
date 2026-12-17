@@ -1,4 +1,7 @@
-"""Exact check of the eleven odd cycles 5 <= n <= 25 not covered by the Lean theorem.
+"""Independent exact check, by a different method, of the eleven odd cycles 5 <= n <= 25.
+
+The Lean proof handles these cycles with chain certificates (QuantumWalkMixing/SmallCycles.lean);
+this script cross-checks them with a gcd computation.
 
 For each odd n, write mu_k = cos(2*pi*k/n) in a Z-basis of the lattice
 Lambda_n = Z-span{mu_k}, with integer coordinates c_k, and form
