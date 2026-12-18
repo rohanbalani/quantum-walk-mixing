@@ -1,3 +1,4 @@
+
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
@@ -7,13 +8,13 @@ title: "Lean Formalization of Quantitative Quantum-Walk Mixing Obstructions on C
 authors:
   - family-names: "Balani"
     given-names: "Rohan"
+    orcid: "https://orcid.org/0009-0007-9951-8684"
 
-orcid: "https://orcid.org/0009-0007-9951-8684"
 version: "1.0.0"
 date-released: "2026-12-18"
 license: "Apache-2.0"
 
-doi: "https://doi.org/10.5281/zenodo.25390268"
+doi: "10.5281/zenodo.25390268"
 
 url: "https://github.com/rohanbalani/quantum-walk-mixing"
 
