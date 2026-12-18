@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+
+title: "Lean Formalization of Quantitative Quantum-Walk Mixing Obstructions on Cycles"
+
+authors:
+  - family-names: "Balani"
+    given-names: "Rohan"
+
+orcid: "https://orcid.org/0009-0007-9951-8684"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: "Apache-2.0"
+
+doi: "https://doi.org/10.5281/zenodo.25390268"
+
+url: "https://github.com/rohanbalani/quantum-walk-mixing"
+
+abstract: >
+  A Lean formalization of quantitative obstructions to uniform and
+  approximate uniform mixing in even cycles, including a generalization
+  to weighted bipartite circulant Hamiltonians, together with
+  conditional results concerning uniform mixing on cycles under
+  Schanuel's conjecture.
+
+keywords:
+  - Quantum walks
+  - Graph theory
+  - Uniform mixing
+  - Circulant graphs
+  - Lean
+  - Formal verification
