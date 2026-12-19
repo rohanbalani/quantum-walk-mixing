@@ -13,7 +13,7 @@ version: "1.0.0"
 date-released: "2026-12-18"
 license: "Apache-2.0"
 
-doi: "https://doi.org/10.5281/zenodo.25390268"
+doi: "10.5281/zenodo.25390268"
 
 url: "https://github.com/rohanbalani/quantum-walk-mixing"
 
