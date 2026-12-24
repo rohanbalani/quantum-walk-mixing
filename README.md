@@ -1,6 +1,6 @@
 # Quantum walk mixing on cycles (Lean 4)
 
-**Manuscript:** R. Balani, *Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture* (2026).
+**Paper:** R. Balani, *Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture*, [arXiv:2612.33602](https://arxiv.org/abs/2612.33602) (2026).
 
 **Manuscript and source archive:** [Zenodo](https://doi.org/10.5281/zenodo.25403163).
 
@@ -77,14 +77,18 @@ This composition has **not** been compiled. openai/math pins Lean `v4.34.1` with
 - Ahmadi, Belk, Tamon and Wendler [ABTW] conjectured that $C_3$ and $C_4$ are the only cycles with uniform mixing.
 - Godsil, Mullin and Roy [GMR] proved this for even $n \ge 6$ and for primes $p \ge 5$; for even $n$ divisible by 4 their argument uses the Gelfond–Schneider theorem. They also showed that $C_p$ admits ε-uniform mixing.
 - Monterde [M, Thm 9] showed that ε-uniform mixing on a weighted bipartite graph forces $4 \mid n$. If the graph is also singular with integer weights, $n$ must be an even perfect square. Since $A(C_n)$ is singular exactly when $4 \mid n$, this left the even cycles $C_{4a^2}$ with $a \ge 2$ ($C_{16}, C_{36}, C_{64}, \dots$) open.
-- Cao and Zhu [CZ] excluded uniform mixing on $C_9$ and $C_{15}$ (see also [GPY] for $C_9$) and showed that $C_{p^2}$ admits ε-uniform mixing.
+- Cao and Zhu [CZ] excluded uniform mixing on $C_9$ and $C_{15}$ (see also [GPY] for $C_9$) and showed that $C_{p^2}$ admits ε-uniform mixing. A Lean proof for $C_{21}$ has been posted [TR], and Aw, Cao and Ku [ACK] have since excluded every cycle of prime-power order $n \ge 5$.
+- Ye [Ye] was the first to prove, and formalize in Lean, that Schanuel's conjecture implies the full ABTW conjecture (posted 15 December 2026). Our proof of that implication (Result 2) was found independently; both reduce to a common factor of the autocorrelation polynomials and rule it out differently.
 
 **New here** (to our knowledge, as of December 2026):
 
 1. $C_4$ is the only even cycle with ε-uniform mixing. This settles $C_{4a^2}$ for $a \ge 2$.
 2. The same holds for all bipartite circulants of order $n \ge 6$ with arbitrary real weights, with an explicit gap of $1/n^2$ at every time.
 3. The even case of the ABTW conjecture gets a proof without transcendence theory.
-4. Schanuel's conjecture implies the full ABTW conjecture. We found no earlier statement of this implication.
+
+**Also here:**
+
+4. An independent proof, and an independent Lean formalization, of Ye's theorem [Ye] that Schanuel's conjecture implies the full ABTW conjecture.
 5. Everything above is formalized in Lean 4.
 
 ## Proof outline, Result 1
@@ -156,7 +160,6 @@ Two optional Python scripts (need `pip install python-flint`; each runs in secon
 ## Open targets
 
 - Compile the composition with openai/math's Lean proof of Schanuel's conjecture on a common Lean/Mathlib version.
-- Prove in Lean that $C_3$ and $C_4$ do admit uniform mixing (the known, easy direction of the ABTW conjecture).
 - ε-uniform mixing on $C_{p^k}$ for $k \ge 3$ (e.g. $C_{27}$).
 
 ## Provenance
@@ -175,4 +178,8 @@ Apache 2.0 (see `LICENSE`). The three definitions copied from formal-conjectures
 - [CZ] X. Cao, C. Zhu, *Uniform mixing and ε-uniform mixing on cycles* (2026). [arXiv:2607.04207](https://arxiv.org/abs/2607.04207)
 - [GPY] A. Gray, P. Patel, I. Young, *The cycle $C_9$ does not admit uniform mixing* (2026). [arXiv:2607.28345](https://arxiv.org/abs/2607.28345)
 - [OAI] OpenAI, *Schanuel's conjecture*, preprint dated December 9, 2026 (repository edition of December 11, 2026). [paper](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf), Lean: [`lean/OAI/NumberTheory/Transcendence/Schanuel.lean`](https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean)
+- [Sut] A. V. Sutherland, *Schanuel's conjecture: verification status* (December 19, 2026). [report](https://math.mit.edu/~drew/schanuel/)
+- [ACK] W. C. Aw, X. Cao, C. Y. Ku, *Constrained cyclic roots of prime-power length and uniform mixing* (2026). [arXiv:2612.36095](https://arxiv.org/abs/2612.36095)
+- [TR] the-omega-institute/trureturing, Lean proof for $C_{21}$. [pull request #14443](https://github.com/the-omega-institute/trureturing/pull/14443)
+- [Ye] Z. Ye, *Instantaneous uniform mixing on cycle graphs: unconditional exclusion of even cycles and complete characterization under Schanuel's conjecture* (December 15, 2026). [Zenodo](https://doi.org/10.5281/zenodo.25246709), [GitHub](https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing)
 - Schanuel's conjecture in Lean: [formal-conjectures `Wikipedia/Schanuel.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Schanuel.lean)

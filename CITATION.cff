@@ -32,3 +32,15 @@ keywords:
   - Circulant graphs
   - Lean
   - Formal verification
+
+preferred-citation:
+  type: article
+  title: "Uniform mixing of continuous-time quantum walks on cycles and Schanuel's conjecture"
+  authors:
+    - family-names: "Balani"
+      given-names: "Rohan"
+      orcid: "https://orcid.org/0009-0007-9951-8684"
+  journal: "arXiv preprint arXiv:2612.33602"
+  year: 2026
+  doi: "10.48550/arXiv.2612.33602"
+  url: "https://arxiv.org/abs/2612.33602"
