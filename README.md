@@ -157,9 +157,14 @@ Two optional Python scripts (need `pip install python-flint`; each runs in secon
 - `scripts/small_odd_cycles.py`: independent gcd cross-check of odd $5 \le n \le 25$.
 - `.github/workflows/lean_action_ci.yml`: rebuilds the project on GitHub after every push.
 
+## Unconditional version
+
+Carlo Perassi has compiled this repository, unchanged, together with a port of OpenAI's Lean proof of Schanuel's conjecture [OAI] to Lean and Mathlib v4.36.0: [carlok/quantum-walk-unconditional](https://github.com/carlok/quantum-walk-unconditional). There, `cycle_mixing` is `AllCycles.cycle_mixing_of_schanuel` with the hypothesis removed, using only the standard axioms. It rests on OpenAI's proof, which has been machine-checked [Sut] but not refereed. Its final check used previously compiled files of the port; its README lists what was rebuilt from source.
+
+Cao and Luo [CL] have since used Schanuel's conjecture, citing OpenAI's proof, to classify uniform mixing on all simple undirected circulant graphs: only $K_2$, $K_3$, $C_4$ and $K_4$ admit it.
+
 ## Open targets
 
-- Compile the composition with openai/math's Lean proof of Schanuel's conjecture on a common Lean/Mathlib version.
 - ε-uniform mixing on $C_{p^k}$ for $k \ge 3$ (e.g. $C_{27}$).
 
 ## Provenance
@@ -180,6 +185,7 @@ Apache 2.0 (see `LICENSE`). The three definitions copied from formal-conjectures
 - [OAI] OpenAI, *Schanuel's conjecture*, preprint dated December 9, 2026 (repository edition of December 11, 2026). [paper](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf), Lean: [`lean/OAI/NumberTheory/Transcendence/Schanuel.lean`](https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/Transcendence/Schanuel.lean)
 - [Sut] A. V. Sutherland, *Schanuel's conjecture: verification status* (December 19, 2026). [report](https://math.mit.edu/~drew/schanuel/)
 - [ACK] W. C. Aw, X. Cao, C. Y. Ku, *Constrained cyclic roots of prime-power length and uniform mixing* (2026). [arXiv:2612.36095](https://arxiv.org/abs/2612.36095)
+- [CL] X. Cao, G. Luo, *Instantaneous uniform mixing on circulant graphs* (2026). [arXiv:2612.38598](https://arxiv.org/abs/2612.38598)
 - [TR] the-omega-institute/trureturing, Lean proof for $C_{21}$. [pull request #14443](https://github.com/the-omega-institute/trureturing/pull/14443)
 - [Ye] Z. Ye, *Instantaneous uniform mixing on cycle graphs: unconditional exclusion of even cycles and complete characterization under Schanuel's conjecture* (December 15, 2026). [Zenodo](https://doi.org/10.5281/zenodo.25246709), [GitHub](https://github.com/LingyeNBird/cycle-quantum-walk-uniform-mixing)
 - Schanuel's conjecture in Lean: [formal-conjectures `Wikipedia/Schanuel.lean`](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Wikipedia/Schanuel.lean)
